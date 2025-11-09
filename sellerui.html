@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hyder Express</title>
+    <link rel="shortcut icon" href="assest/images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark py-2" style="background: rgba(0,0,0,0.30); backdrop-filter: blur(8px);">
+    <div class="container">
+
+        <!-- Brand / Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-4 mx-2" href="#">
+            <img src="assest/images/logo header.png" alt="Hyder Express" width="150" height="42"  />
+        </a>
+
+        <!-- Offcanvas toggle & mobile search (visible on xs-sm-md) -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+            <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu" aria-label="Open menu">
+                <i class="fa fa-bars"></i>
+            </button>
+            <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-label="Open search">
+                <i class="fa fa-search"></i>
+            </button>
+        </div>
+
+        <!-- Center search for lg+ (collapses on small) -->
+        <div class="collapse navbar-collapse justify-content-center">
+            <form class="w-100 px-3 d-none d-lg-block">
+                <div class="input-group rounded-pill shadow-sm overflow-hidden" style="max-width:900px; margin:0 auto;">
+                    <span class="input-group-text bg-white border-0 ps-3">
+                        <i class="fa fa-search text-muted"></i>
+                    </span>
+                    <input class="form-control border-0" type="search" placeholder="Search products, orders, categories..." aria-label="Search" />
+                    <button class="btn  rounded-end" style="background-color: #ffbf2f; color: white;" type="submit">Search</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Right actions -->
+        <div class="d-flex align-items-center gap-2">
+            <a href="#" class="btn btn-link text-decoration-none text-white d-none d-sm-inline-flex align-items-center gap-2">
+                <i class="fa fa-shopping-cart fa-lg"></i>
+                <span class="d-none d-md-inline">Cart</span>
+            </a>
+
+            <a href="#" class="position-relative text-white d-none d-sm-inline-block" title="Notifications">
+                <i class="fa fa-bell fa-lg"></i>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+            </a>
+
+            <div class="dropdown mx-5">
+                <a class="btn btn-light btn-sm d-flex align-items-center gap-2" href="#" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="assest/images/avatar.png" alt="..." width="36" height="36" class="rounded-circle" style="border: solid 1px black; background-color: white;" />
+                    <span class="d-none d-md-inline">Seller</span>
+                    <i class="fa fa-chevron-down ms-1"></i>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+                    <li><a class="dropdown-item" href="sellerprofile.html">Profile</a></li>
+                    <li><a class="dropdown-item" href="sellerdashboard.html">Dashboard</a></li>
+                    <li><a class="dropdown-item" href="sellerui.html">Add profile info <br>and product</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="signup-page.html">Sign out</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Offcanvas menu (contains compact search + nav for small screens) -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+    <div class="offcanvas-header">
+        <div class="d-flex align-items-center gap-2">
+            <img src="assest/images/logo.png" alt="Hyder Express" width="36" height="36" class="rounded-circle" />
+            <h5 class="offcanvas-title mb-0" id="offcanvasMenuLabel">Hyder Express</h5>
+        </div>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <form class="mb-3">
+            <div class="input-group rounded-pill overflow-hidden shadow-sm">
+                <span class="input-group-text bg-white border-0 ps-3">
+                    <i class="fa fa-search text-muted"></i>
+                </span>
+                <input type="search" class="form-control border-0" placeholder="Search products, orders, categories..." aria-label="Search" />
+                <button class="btn btn-primary" type="submit">Search</button>
+            </div>
+        </form>
+
+        <nav class="nav flex-column mb-3">
+            <a class="nav-link py-2" href="#"><i class="fa fa-home me-2"></i>Home</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-box-open me-2"></i>Products</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-bag-shopping me-2"></i>Orders</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-life-ring me-2"></i>Help & Support</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-chart-line me-2"></i>Analytics</a>
+        </nav>
+
+        <div class="mt-3">
+            <a class="btn btn-primary w-100 mb-2" href="#">Create Listing</a>
+            <a class="btn btn-outline-secondary w-100" href="#">Manage Account</a>
+        </div>
+
+        <div class="mt-4 text-muted small">
+            <div class="d-flex align-items-center gap-2">
+                <i class="fa fa-envelope"></i>
+                <span>support@hyderexpress.example</span>
+            </div>
+            <div class="d-flex align-items-center gap-2 mt-2">
+                <i class="fa fa-phone"></i>
+                <span>+1 (555) 123-4567</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Hero / Top banner -->
+<section class="hero">
+    <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between gap-3">
+        <div>
+            <h1 class="h3 mb-1" style="font-weight:700">Welcome back, Seller</h1>
+            <p class="lead mb-0">Manage your profile, add new products and track store activity — designed for clarity and speed.</p>
+        </div>
+
+        <div class="d-flex gap-2 btn-group">
+            <a href="#add-product" class="btn btn-cta px-4 py-2">Create New Listing</a>
+            <a href="#profile-edit" class="btn btn-outline-ghost px-4 py-2">Edit Profile</a>
+        </div>
+    </div>
+</section>
+
+<!-- Main content: Profile edit (left) + Add product (right) -->
+<main class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Profile edit -->
+            <div id="profile-edit" class="col-12 col-lg-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3" style="font-weight:600">Profile & Store</h5>
+
+                        <div class="d-flex flex-column align-items-center text-center mb-3">
+                            <div class="profile-avatar mb-2" aria-hidden="true">
+                                <img src="assest/images/avatar.png" alt="avatar">
+                            </div>
+
+                            <label class="btn btn-sm btn-outline-secondary mt-2 mb-0" style="border-radius:999px; padding-left:12px; padding-right:12px;">
+                                Change Photo
+                                <input id="profileFile" type="file" accept="image/*">
+                            </label>
+                        </div>
+
+                        <form id="profileForm" novalidate>
+                            <div class="mb-2">
+                                <label class="form-label small">Full name</label>
+                                <input type="text" class="form-control" id="sellerName" placeholder="Jane Doe">
+                            </div>
+                            <div class="mb-2">
+                                <label class="form-label small">Email</label>
+                                <input type="email" class="form-control" id="sellerEmail" placeholder="seller@example.com">
+                            </div>
+                            <div class="mb-2">
+                                <label class="form-label small">Phone</label>
+                                <input type="tel" class="form-control" id="sellerPhone" placeholder="+1 (555) 123-4567">
+                            </div>
+                            <div class="mb-2">
+                                <label class="form-label small">Store name</label>
+                                <input type="text" class="form-control" id="storeName" placeholder="My Store">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small">Store description</label>
+                                <textarea id="storeDesc" class="form-control" rows="3" placeholder="Short info about your store"></textarea>
+                            </div>
+
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn" style="width:100%; background:var(--primary); color:var(--light-black); font-weight:600; border-radius:10px;">Save changes</button>
+                                <button type="reset" class="btn btn-outline-secondary" style="border-radius:10px;">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add product -->
+            <div id="add-product" class="col-12 col-lg-8">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3" style="font-weight:600">Add Product</h5>
+
+                        <form id="productForm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label small">Product name</label>
+                                    <input type="text" id="productName" class="form-control" placeholder="e.g., Cotton T-shirt" required>
+                                </div>
+                                <div class="col-md-3">
+                                    <label class="form-label small">Category</label>
+                                    <select id="productCategory" class="form-select">
+                                        <option>Clothing</option>
+                                        <option>Electronics</option>
+                                        <option>Home</option>
+                                        <option>Accessories</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <label class="form-label small">Price (USD)</label>
+                                    <input type="number" id="productPrice" class="form-control" min="0" step="0.01" placeholder="0.00" required>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <label class="form-label small">Quantity</label>
+                                    <input type="number" id="productQty" class="form-control" min="0" placeholder="0">
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label small">Short description</label>
+                                    <textarea id="productDesc" class="form-control" rows="3" placeholder="Brief description"></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label small">Images</label>
+
+                                    <div class="file-drop">
+                                        <div class="d-flex align-items-center gap-3">
+                                            <label class="btn btn-outline-secondary mb-0" style="border-radius:10px;">
+                                                Upload Images
+                                                <input id="productFiles" type="file" accept="image/*" multiple>
+                                            </label>
+                                            <div class="hint">
+                                                PNG, JPG — up to 5 files<br>
+                                                (Preview requires JavaScript; files will upload on submit)
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex flex-wrap gap-2 mt-3" aria-hidden="true">
+                                        <!-- Static placeholders to indicate where previews will appear -->
+                                        <div style="width:96px; height:96px; border-radius:8px; background:linear-gradient(180deg,#fff,#f6f6f6); border:1px solid rgba(0,0,0,0.04); display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:12px;">Preview</div>
+                                        <div style="width:96px; height:96px; border-radius:8px; background:linear-gradient(180deg,#fff,#f6f6f6); border:1px solid rgba(0,0,0,0.04); display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:12px;">Preview</div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <div class="d-flex gap-2">
+                                        <button type="submit" class="btn" style="background:#2ecc71; color:#fff; border-radius:10px;">Add Product</button>
+                                        <button type="reset" class="btn btn-outline-secondary" style="border-radius:10px;">Clear</button>
+                                        <div class="ms-auto align-self-center text-muted small">Tip: Clear, accurate info sells better.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-dark text-light py-4">
+    <div class="container">
+        <div class="row gy-3">
+            <div class="col-12 col-md-4">
+                <h6 class="mb-2" style="color:var(--primary); font-weight:700;">Hyder Express</h6>
+                <p class="small text-muted mb-0">Fast and reliable marketplace tools for sellers. Manage listings, orders, and account settings from one place.</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <h6 class="mb-2">Quick links</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li><a class="text-decoration-none" href="#">Dashboard</a></li>
+                    <li><a class="text-decoration-none" href="#">Listings</a></li>
+                    <li><a class="text-decoration-none" href="#">Orders</a></li>
+                    <li><a class="text-decoration-none" href="#">Help</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-3">
+                <h6 class="mb-2">Support</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="text-muted"><i class="fa fa-envelope me-2"></i>support@hyderexpress.example</li>
+                    <li class="text-muted mt-1"><i class="fa fa-phone me-2"></i>+1 (555) 123-4567</li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-3 d-flex flex-column align-items-md-end">
+                <div class="mb-2">
+                    <a class="btn social-btn btn-sm me-1" href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a class="btn social-btn btn-sm me-1" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn social-btn btn-sm" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <small class="text-muted">© 2025 Hyder Express</small>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="assest/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

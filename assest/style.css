@@ -1,0 +1,340 @@
+::selection {
+    background-color: whitesmoke;
+    color: rgba(212, 140, 6, 0.914);
+
+}
+
+/* nav-bar */
+
+nav {
+    width: 100%;
+    height: auto;
+    color: rgb(13, 13, 13);
+    font-size: large;
+    position: fixed;
+    z-index: 1000;
+    top: 0px;
+    background-color: rgba(34, 34, 34, 0.252);
+
+}
+
+nav img {
+    max-width: 200px;
+}
+
+nav ul li a {
+    color: rgb(255, 255, 255);
+}
+
+nav ul li a:hover {
+    color: rgba(212, 140, 6, 0.914);
+    transition: all 0.5s;
+    text-shadow: 0px 5px 5px rgba(30, 30, 30, 0.269);
+
+}
+
+nav .nav-buttons>button {
+    background-color: rgb(236, 152, 8);
+    color: white !important;
+
+
+}
+
+/* nav-bar:hover */
+
+nav .nav-buttons>button:hover {
+    background: none;
+    color: rgba(212, 140, 6, 0.914) !important;
+    border: solid 0.5px rgba(212, 140, 6, 0.914);
+    box-shadow: 0px 5px 5px rgba(30, 30, 30, 0.269);
+    transition: ease-in-out 1s;
+}
+
+/* header-section */
+
+header {
+    height: 100vh;
+    width: 100%;
+    z-index: -1000;
+}
+
+/* hero-section */
+
+.hero-section {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+
+}
+
+.hero-section .div1 {
+    position: absolute;
+    top: 100px;
+    left: 30px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 60px;
+    font-family: Cambria, Georgia, ;
+    font-weight: 900;
+    max-width: 500px;
+    width: 100%;
+}
+
+
+
+.carousel-inner>.carousel-item,
+.carousel {
+    height: 100vh;
+    width: 100%;
+}
+
+.carousel-inner>.carousel-item>img {
+    width: 100%;
+    height: 100vh;
+
+}
+
+.div1 button {
+    color: rgba(212, 140, 6, 0.914);
+    width: 200px;
+    font-size: large;
+    border: solid 1px rgba(212, 140, 6, 0.914);
+}
+
+/* signup-page */
+.signup-header {
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/marek-piwnicki-PPoWdNggYu8-unsplash.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.signup-header .img p {
+    color: white;
+    text-transform: uppercase;
+    font-size: 60px;
+    font-family: Cambria, Georgia, ;
+    font-weight: 900;
+    max-width: 500px;
+    text-align: center;
+}
+
+.signup-header .img {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-header .signup {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.signup-header .signup form .div2 {
+    margin-top: 40px;
+    width: 100%;
+}
+
+
+.signup-header .signup form {
+    border: solid 1px rgba(212, 140, 6, 0.914);
+    padding: 100px 50px 30px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+.signup-header .signup form input {
+    width: 350px;
+    padding: 5px 15px;
+    outline: solid 0.5px white;
+    border-radius: 20px;
+    margin: 10px;
+    border: none;
+    background: none;
+}
+
+.signup-header .signup form input:focus {
+    color: rgb(255, 255, 255);
+    outline: 0.5px solid rgb(236, 152, 8);
+}
+
+
+.signup-header .signup form label {
+    padding-left: 15px;
+
+}
+
+.signup-header .signup form button {
+    margin-left: 15px;
+    background: none;
+    width: 100px;
+    background-color: #ffbf2a;
+    border-radius: 0px;
+    margin-top: 10px;
+    color: white;
+}
+
+.signup-header .signup form button:focus {
+    border: #ffbf2a solid 1px;
+    color: #ffbf2a;
+}
+
+#condition {
+    padding-left: 15px;
+    /* color: #249109;   */
+    font-size: small;
+}
+
+/* services */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cart-btn {
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.cart-btn:hover {
+    background-color: #e6a928 !important;
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Seller-UI-Page */
+:root{
+        --primary: #ffbf2f;
+        --white: #ffffff;
+        --light-black: #111214;
+        --muted: rgba(0,0,0,0.55);
+        --card-radius: 12px;
+    }
+
+    /* Make existing navbar match the new style */
+    .navbar {
+        background: linear-gradient(90deg, rgba(255,191,47,0.95) 0%, rgba(255,191,47,0.85) 100%) !important;
+        box-shadow: 0 6px 18px rgba(17,18,20,0.08);
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+    .navbar .navbar-brand img { filter: none; }
+    .navbar .nav-link, .navbar .btn-link, .navbar .dropdown-item {
+        color: var(--light-black) !important;
+    }
+    .navbar .btn-light {
+        background: var(--white);
+        color: var(--light-black);
+        border-radius: 999px;
+        border: 1px solid rgba(0,0,0,0.06);
+    }
+    .navbar .btn-outline-light {
+        color: var(--white) !important;
+        border-color: rgba(255,255,255,0.25) !important;
+        background: transparent !important;
+    }
+
+    /* Hero */
+    .hero {
+        background: linear-gradient(135deg, rgba(255,191,47,0.95) 0%, rgba(17,18,20,0.03) 100%);
+        color: var(--light-black);
+        padding: 3.25rem 0;
+        border-bottom-left-radius: 18px;
+        border-bottom-right-radius: 18px;
+        box-shadow: 0 10px 30px rgba(17,18,20,0.03);
+    }
+    .hero .lead { color: rgba(17,18,20,0.75); }
+
+    .hero .btn-cta {
+        background: linear-gradient(180deg, #ffd85a 0%, var(--primary) 100%);
+        color: var(--light-black);
+        font-weight: 600;
+        border-radius: 999px;
+        box-shadow: 0 6px 18px rgba(255,191,47,0.18);
+    }
+    .hero .btn-outline-ghost {
+        border: 1px solid rgba(0,0,0,0.06);
+        color: var(--light-black);
+        background: rgba(255,255,255,0.85);
+    }
+
+    /* Cards and forms */
+    .card {
+        border: 0;
+        border-radius: var(--card-radius);
+        box-shadow: 0 8px 30px rgba(17,18,20,0.04);
+        overflow: hidden;
+    }
+    .profile-avatar {
+        width: 96px;
+        height: 96px;
+        border-radius: 16px;
+        overflow: hidden;
+        background: linear-gradient(180deg,#fff 0%,#f8f8f8 100%);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        box-shadow: 0 6px 18px rgba(17,18,20,0.04);
+    }
+    .profile-avatar img { width:100%; height:100%; object-fit:cover; }
+
+    input[type="file"] { display:none; }
+
+    .form-control:focus, .form-select:focus {
+        border-color: rgba(255,191,47,0.9);
+        box-shadow: 0 6px 24px rgba(255,191,47,0.08);
+    }
+
+    /* Image placeholders */
+    .file-drop {
+        border: 1px dashed rgba(17,18,20,0.06);
+        border-radius: 10px;
+        padding: 14px;
+        display:flex;
+        gap:12px;
+        align-items:center;
+        background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
+    }
+    .file-drop .hint { color: var(--muted); font-size:0.9rem; }
+
+    /* Footer */
+    footer.bg-dark {
+        background: #0f0f10;
+        color: rgba(255,255,255,0.88);
+        border-top: 4px solid rgba(255,191,47,0.06);
+    }
+    footer a { color: rgba(255,255,255,0.78); }
+    .social-btn {
+        border-radius: 8px;
+        border: 1px solid rgba(255,255,255,0.06);
+        color: rgba(255,255,255,0.9);
+    }
+
+    /* Responsive tweaks */
+    @media (max-width:991px){
+        .hero { text-align:center; }
+        .hero .btn-group { justify-content:center; }
+    }

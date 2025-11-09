@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hyder Express</title>
+    <link rel="shortcut icon" href="assest/images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark py-2" style="background: rgba(0,0,0,0.30); backdrop-filter: blur(8px);">
+    <div class="container">
+
+        <!-- Brand / Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-4 mx-2" href="#">
+            <img src="assest/images/logo header.png" alt="Hyder Express" width="150" height="42"  />
+        </a>
+
+        <!-- Offcanvas toggle & mobile search (visible on xs-sm-md) -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+            <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu" aria-label="Open menu">
+                <i class="fa fa-bars"></i>
+            </button>
+            <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-label="Open search">
+                <i class="fa fa-search"></i>
+            </button>
+        </div>
+
+        <!-- Center search for lg+ (collapses on small) -->
+        <div class="collapse navbar-collapse justify-content-center">
+            <form class="w-100 px-3 d-none d-lg-block">
+                <div class="input-group rounded-pill shadow-sm overflow-hidden" style="max-width:900px; margin:0 auto;">
+                    <span class="input-group-text bg-white border-0 ps-3">
+                        <i class="fa fa-search text-muted"></i>
+                    </span>
+                    <input class="form-control border-0" type="search" placeholder="Search products, orders, categories..." aria-label="Search" />
+                    <button class="btn  rounded-end" style="background-color: #ffbf2f; color: white;" type="submit">Search</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Right actions -->
+        <div class="d-flex align-items-center gap-2">
+            <a href="#" class="btn btn-link text-decoration-none text-white d-none d-sm-inline-flex align-items-center gap-2">
+                <i class="fa fa-shopping-cart fa-lg"></i>
+                <span class="d-none d-md-inline">Cart</span>
+            </a>
+
+            <a href="#" class="position-relative text-white d-none d-sm-inline-block" title="Notifications">
+                <i class="fa fa-bell fa-lg"></i>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+            </a>
+
+            <div class="dropdown mx-5">
+                <a class="btn btn-light btn-sm d-flex align-items-center gap-2" href="#" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="assest/images/avatar.png" alt="..." width="36" height="36" class="rounded-circle" style="border: solid 1px black; background-color: white;" />
+                    <span class="d-none d-md-inline">Seller</span>
+                    <i class="fa fa-chevron-down ms-1"></i>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+                    <li><a class="dropdown-item" href="sellerprofile.html">Profile</a></li>
+                    <li><a class="dropdown-item" href="sellerdashboard.html">Dashboard</a></li>
+                    <li><a class="dropdown-item" href="sellerui.html">Add profile info <br>and product</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="signup-page.html">Sign out</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Offcanvas menu (contains compact search + nav for small screens) -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+    <div class="offcanvas-header">
+        <div class="d-flex align-items-center gap-2">
+            <img src="assest/images/logo.png" alt="Hyder Express" width="36" height="36" class="rounded-circle" />
+            <h5 class="offcanvas-title mb-0" id="offcanvasMenuLabel">Hyder Express</h5>
+        </div>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <form class="mb-3">
+            <div class="input-group rounded-pill overflow-hidden shadow-sm">
+                <span class="input-group-text bg-white border-0 ps-3">
+                    <i class="fa fa-search text-muted"></i>
+                </span>
+                <input type="search" class="form-control border-0" placeholder="Search products, orders, categories..." aria-label="Search" />
+                <button class="btn btn-primary" type="submit">Search</button>
+            </div>
+        </form>
+
+        <nav class="nav flex-column mb-3">
+            <a class="nav-link py-2" href="#"><i class="fa fa-home me-2"></i>Home</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-box-open me-2"></i>Products</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-bag-shopping me-2"></i>Orders</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-life-ring me-2"></i>Help & Support</a>
+            <a class="nav-link py-2" href="#"><i class="fa fa-chart-line me-2"></i>Analytics</a>
+        </nav>
+
+        <div class="mt-3">
+            <a class="btn btn-primary w-100 mb-2" href="#">Create Listing</a>
+            <a class="btn btn-outline-secondary w-100" href="#">Manage Account</a>
+        </div>
+
+        <div class="mt-4 text-muted small">
+            <div class="d-flex align-items-center gap-2">
+                <i class="fa fa-envelope"></i>
+                <span>support@hyderexpress.example</span>
+            </div>
+            <div class="d-flex align-items-center gap-2 mt-2">
+                <i class="fa fa-phone"></i>
+                <span>+1 (555) 123-4567</span>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Profile / Product & Company Details -->
+<main class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Product Details -->
+            <section class="col-lg-8">
+                <div class="card shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-md-5 p-3 d-flex flex-column align-items-center">
+                            <img src="assest/images/product-main.png" alt="Product image" class="img-fluid rounded mb-3" style="max-height:320px; object-fit:contain;">
+                            <div class="d-flex gap-2">
+                                <img src="assest/images/product-thumb1.png" alt="thumb" class="img-thumbnail" style="width:64px; height:64px; object-fit:cover;">
+                                <img src="assest/images/product-thumb2.png" alt="thumb" class="img-thumbnail" style="width:64px; height:64px; object-fit:cover;">
+                                <img src="assest/images/product-thumb3.png" alt="thumb" class="img-thumbnail" style="width:64px; height:64px; object-fit:cover;">
+                            </div>
+                        </div>
+
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h2 class="card-title mb-1">Premium Cotton Shirt — Navy Blue</h2>
+                                <div class="d-flex align-items-center gap-3 mb-2">
+                                    <div class="text-warning">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star-half-alt"></i>
+                                    </div>
+                                    <small class="text-muted">4.6 (128 reviews)</small>
+                                </div>
+
+                                <div class="mb-3">
+                                    <h3 class="text-success mb-0">$24.99</h3>
+                                    <small class="text-muted">Inclusive of all taxes • Free shipping over $50</small>
+                                </div>
+
+                                <p class="card-text text-muted">A classic, breathable cotton shirt crafted for everyday comfort and durability. Available in multiple sizes and colors. Perfect for casual or semi-formal wear.</p>
+
+                                <ul class="list-unstyled mb-3">
+                                    <li><strong>Material:</strong> 100% Cotton</li>
+                                    <li><strong>Sizes:</strong> S, M, L, XL</li>
+                                    <li><strong>SKU:</strong> CX-2025-NV</li>
+                                </ul>
+
+                                <div class="d-flex gap-2 mb-3">
+                                    <button class="btn btn-warning">Message Seller</button>
+                                    <button class="btn btn-outline-secondary">Add to Favorites</button>
+                                </div>
+
+                                <hr>
+
+                                <h5 class="mb-2">Product Details</h5>
+                                <p class="small text-muted">This premium cotton shirt is machine-washable and pre-shrunk for a reliable fit. Reinforced seams ensure long-lasting wear. Color fastness tested for 20+ washes.</p>
+
+                                <h6 class="mt-3">Specifications</h6>
+                                <table class="table table-sm">
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">Weight</th>
+                                            <td>220 g</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Origin</th>
+                                            <td>Made in Pakistan</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Warranty</th>
+                                            <td>30 days return policy</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews -->
+                <div class="card mt-4 shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="mb-0">Customer Reviews</h5>
+                            <small class="text-muted">Showing 3 of 128</small>
+                        </div>
+
+                        <div class="border-top pt-3">
+                            <div class="d-flex mb-3">
+                                <img src="assest/images/avatar.png" class="rounded-circle me-3" width="48" height="48" alt="avatar">
+                                <div>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <strong>Ahmed K.</strong>
+                                        <small class="text-muted">• 2 weeks ago</small>
+                                    </div>
+                                    <div class="text-warning small">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </div>
+                                    <p class="mb-0 small text-muted">Excellent fabric and fit. Delivered on time. Highly recommend.</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex mb-3">
+                                <img src="assest/images/avatar.png" class="rounded-circle me-3" width="48" height="48" alt="avatar">
+                                <div>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <strong>Sara B.</strong>
+                                        <small class="text-muted">• 1 month ago</small>
+                                    </div>
+                                    <div class="text-warning small">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </div>
+                                    <p class="mb-0 small text-muted">Nice shirt but size runs slightly large.</p>
+                                </div>
+                            </div>
+
+                            <a href="#" class="btn btn-link p-0">View all reviews</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Company / Seller Details -->
+            <aside class="col-lg-4">
+                <div class="card shadow-sm mb-3">
+                    <div class="card-body text-center">
+                        <img src="assest/images/company-logo.png" alt="Company logo" class="rounded-circle mb-2" width="84" height="84" style="object-fit:cover;">
+                        <h5 class="mb-1">Hyder Emporium</h5>
+                        <small class="text-muted d-block mb-2">Seller since 2019 • Karachi, PK</small>
+                        <div class="mb-3">
+                            <span class="badge bg-success">Verified Seller</span>
+                            <span class="badge bg-light text-dark">Top Rated</span>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <a href="sellerui.html" class="btn btn-outline-primary btn-sm">Visit Store</a>
+                            <a href="mailto:support@hyderexpress.example" class="btn btn-primary btn-sm">Contact Seller</a>
+                        </div>
+
+                        <hr class="my-3">
+
+                        <div class="text-start small">
+                            <p class="mb-1"><strong>Business type:</strong> Manufacturer & Retailer</p>
+                            <p class="mb-1"><strong>Response time:</strong> Within 24 hours</p>
+                            <p class="mb-0"><strong>Return Policy:</strong> 30 days returns accepted</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm mb-3">
+                    <div class="card-body">
+                        <h6 class="mb-3">Store Stats</h6>
+                        <div class="d-flex justify-content-between">
+                            <small class="text-muted">Products</small>
+                            <strong>142</strong>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <small class="text-muted">Followers</small>
+                            <strong>8.4k</strong>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <small class="text-muted">Fulfillment rate</small>
+                            <strong>99%</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h6 class="mb-2">Company Details</h6>
+                        <ul class="list-unstyled small text-muted mb-0">
+                            <li class="mb-2"><i class="fa fa-map-marker-alt me-2"></i>12 Market Street, Karachi</li>
+                            <li class="mb-2"><i class="fa fa-envelope me-2"></i>support@hyderexpress.example</li>
+                            <li class="mb-2"><i class="fa fa-phone me-2"></i>+1 (555) 123-4567</li>
+                            <li><i class="fa fa-globe me-2"></i>www.hyderexpress.example</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</main>
+
+<!-- Footer (same style as sellerui.html) -->
+<footer class="bg-dark text-light pt-5">
+    <div class="container">
+        <div class="row gy-4">
+            <div class="col-md-4">
+                <img src="assest/images/logo footer.png" alt="Hyder Express" width="140" class="mb-3">
+                <p class="small text-muted">Hyder Express connects sellers and buyers with a trusted marketplace experience. Quality products, secure payments, and reliable delivery.</p>
+                <div class="d-flex gap-2">
+                    <a href="#" class="text-light"><i class="fa fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fa fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fa fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fa fa-linkedin fa-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <h6 class="text-white">Company</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-muted text-decoration-none">About us</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Careers</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Press</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h6 class="text-white">Help</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-muted text-decoration-none">Support</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Shipping</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Returns</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h6 class="text-white">Subscribe</h6>
+                <form class="d-flex">
+                    <input type="email" class="form-control form-control-sm me-2" placeholder="Enter your email">
+                    <button class="btn btn-warning btn-sm">Subscribe</button>
+                </form>
+                <p class="small text-muted mt-3">© <span id="year"></span> Hyder Express. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // footer year
+    document.getElementById('year')?.replaceWith(document.createTextNode(new Date().getFullYear()));
+</script>
+
+
+</body>
+</html>
